@@ -19,3 +19,16 @@ _offline/
 
 # Figma Make's guidelines template — never filled in, not part of the site
 guidelines/
+
+# CV build output
+main.pdf
+main.log
+main.synctex.gz
+cv-fonts/
+main-short.tex
+main-short.pdf
+main-short.log
+main-short.synctex.gz
+
+# copied from node_modules by the prebuild/predev scripts
+public/pdf.worker.min.mjs

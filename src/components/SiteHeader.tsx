@@ -7,9 +7,8 @@ import { projectsVisible } from "../data/systems";
 const links = [
     { label: "Home", href: "/" },
     { label: "Publications", href: "/publications" },
+    { label: "CV", href: "/cv" },
     ...(projectsVisible ? [{ label: "Projects", href: "/projects" }] : []),
-    // CV hidden from the nav for now; /cv still builds
-    // { label: "CV", href: "/cv" },
 ];
 
 /**
